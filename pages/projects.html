@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Aurum Estates</title>
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/projects.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="projects">
+    <div class="loader" id="loader"><div class="loader-brand">AURUM</div><div class="loader-line"></div><p data-i18n="loaderText">Luxury Estates</p></div>
+
+    <header class="navbar" id="navbar">
+        <a href="../index.html" class="brand"><span class="brand-mark">A</span><span><strong>AURUM</strong><small>ESTATES</small></span></a>
+        <nav class="nav-menu" id="navMenu">
+            <a href="../index.html" data-i18n="navHome">Home</a>
+            <a href="properties.html" data-i18n="navProperties">Properties</a>
+            <a href="about.html" data-i18n="navAbout">About Us</a>
+            <a href="services.html" data-i18n="navServices">Services</a>
+            <a href="projects.html" class="active" data-i18n="navProjects">Projects</a>
+            <a href="testimonials.html" data-i18n="navTestimonials">Testimonials</a>
+            <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="nav-actions"><button class="icon-btn" id="themeToggle">🌙</button><button class="lang-btn" id="languageToggle">AR</button><button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button></div>
+    </header>
+
+    <main>
+        <section class="page-hero projects-hero">
+            <div class="hero-shade"></div>
+            <div class="page-hero-content reveal">
+                <span class="eyebrow" data-i18n="projectsEyebrow">Signature Portfolio</span>
+                <h1 data-i18n="projectsTitle">Luxury Projects</h1>
+                <p data-i18n="projectsSubtitle">Explore our finest residences, private estates and architectural landmarks.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-i18n="gallery">Gallery</span>
+                <h2 data-i18n="galleryTitle">Recent Luxury Projects</h2>
+            </div>
+
+            <div class="project-tabs reveal">
+                <button class="project-tab active" data-filter="all" data-i18n="all">All</button>
+                <button class="project-tab" data-filter="villa" data-i18n="villa">Villa</button>
+                <button class="project-tab" data-filter="penthouse" data-i18n="penthouse">Penthouse</button>
+                <button class="project-tab" data-filter="waterfront" data-i18n="waterfront">Waterfront</button>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card reveal" data-category="villa"><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=85" alt="Villa"><div><h3>Golden Palm Villa</h3><span>Beverly Hills</span></div></article>
+                <article class="project-card large reveal" data-category="waterfront"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1200&q=85" alt="Waterfront"><div><h3>Ocean Crest Estate</h3><span>Malibu</span></div></article>
+                <article class="project-card reveal" data-category="penthouse"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Penthouse"><div><h3>Skyline Penthouse</h3><span>Manhattan</span></div></article>
+                <article class="project-card reveal" data-category="villa"><img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=85" alt="Villa"><div><h3>The Marble House</h3><span>Miami</span></div></article>
+                <article class="project-card reveal" data-category="waterfront"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Waterfront"><div><h3>Azure Bay Residence</h3><span>Miami Beach</span></div></article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+                        <div>
+                <h3>AURUM ESTATES</h3>
+                <p data-i18n="footerText">Luxury real estate advisory for premium residences, investments and private property portfolios.</p>
+                <div class="socials"><a href="#">Fb</a><a href="#">In</a><a href="#">Ig</a><a href="#">X</a></div>
+            </div>
+
+            <div>
+                <h4 data-i18n="quickLinks">Quick Links</h4>
+                <a href="properties.html" data-i18n="navProperties">Properties</a>
+                <a href="about.html" data-i18n="navAbout">About Us</a>
+                <a href="services.html" data-i18n="navServices">Services</a>
+                <a href="contact.html" data-i18n="navContact">Contact</a>
+            </div>
+
+            <div>
+                <h4 data-i18n="services">Services</h4>
+                <a href="services.html" data-i18n="buyProperty">Buy Property</a>
+                <a href="services.html" data-i18n="sellProperty">Sell Property</a>
+                <a href="services.html" data-i18n="investments">Investments</a>
+                <a href="services.html" data-i18n="consulting">Consulting</a>
+            </div>
+
+            <div>
+                <h4 data-i18n="contactInfo">Contact Info</h4>
+                <p>+1 800 555 0199</p>
+                <p>hello@aurumestates.com</p>
+                <p data-i18n="address">900 Luxury Avenue, Beverly Hills</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p data-i18n="copyright">© 2026 Aurum Estates. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/animation.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | Aurum Estates</title>
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/testimonials.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="testimonials">
+    <div class="loader" id="loader">
+        <div class="loader-brand">AURUM</div>
+        <div class="loader-line"></div>
+        <p data-i18n="loaderText">Luxury Estates</p>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <a href="../index.html" class="brand">
+            <span class="brand-mark">A</span>
+            <span><strong>AURUM</strong><small>ESTATES</small></span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="../index.html" data-i18n="navHome">Home</a>
+            <a href="properties.html" data-i18n="navProperties">Properties</a>
+            <a href="about.html" data-i18n="navAbout">About Us</a>
+            <a href="services.html" data-i18n="navServices">Services</a>
+            <a href="projects.html" data-i18n="navProjects">Projects</a>
+            <a href="testimonials.html" class="active" data-i18n="navTestimonials">Testimonials</a>
+            <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="icon-btn" id="themeToggle">🌙</button>
+            <button class="lang-btn" id="languageToggle">AR</button>
+            <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero testimonials-hero">
+            <div class="hero-shade"></div>
+            <div class="page-hero-content reveal">
+                <span class="eyebrow" data-i18n="testimonialsEyebrow">Client Reviews</span>
+                <h1 data-i18n="testimonialsTitle">Testimonials</h1>
+                <p data-i18n="testimonialsSubtitle">Trusted by homeowners, investors, executives and international buyers.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-i18n="clientStories">Client Stories</span>
+                <h2 data-i18n="reviewsTitle">Luxury Service, Proven Results</h2>
+            </div>
+
+            <div class="testimonial-slider reveal">
+                <button class="slider-btn" id="testimonialPrev">‹</button>
+                <article class="testimonial-card glass" id="testimonialCard"></article>
+                <button class="slider-btn" id="testimonialNext">›</button>
+            </div>
+
+            <div class="testimonial-dots" id="testimonialDots"></div>
+        </section>
+
+        <section class="section review-section">
+            <div class="review-grid">
+                <article class="review-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="review1">Aurum Estates sold our mansion above asking price while protecting our privacy.</p>
+                    <h3>Michael Laurent</h3>
+                    <span>Beverly Hills</span>
+                </article>
+
+                <article class="review-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="review2">Their investment insight helped us secure a waterfront property with outstanding upside.</p>
+                    <h3>Robert Chen</h3>
+                    <span>Miami</span>
+                </article>
+
+                <article class="review-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p data-i18n="review3">Professional, elegant and precise. The entire buying journey felt effortless.</p>
+                    <h3>Emma Williams</h3>
+                    <span>Manhattan</span>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div><h3>AURUM ESTATES</h3><p data-i18n="footerText">Luxury real estate advisory for premium residences, investments and private property portfolios.</p><div class="socials"><a href="#">Fb</a><a href="#">In</a><a href="#">Ig</a><a href="#">X</a></div></div>
+            <div><h4 data-i18n="quickLinks">Quick Links</h4><a href="properties.html" data-i18n="navProperties">Properties</a><a href="about.html" data-i18n="navAbout">About Us</a><a href="services.html" data-i18n="navServices">Services</a><a href="contact.html" data-i18n="navContact">Contact</a></div>
+            <div><h4 data-i18n="services">Services</h4><a href="services.html" data-i18n="buyProperty">Buy Property</a><a href="services.html" data-i18n="sellProperty">Sell Property</a><a href="services.html" data-i18n="investments">Investments</a><a href="services.html" data-i18n="consulting">Consulting</a></div>
+            <div><h4 data-i18n="contactInfo">Contact Info</h4><p>+1 800 555 0199</p><p>hello@aurumestates.com</p><p data-i18n="address">900 Luxury Avenue, Beverly Hills</p></div>
+        </div>
+        <div class="footer-bottom"><p data-i18n="copyright">© 2026 Aurum Estates. All Rights Reserved.</p></div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/animation.js"></script>
+    <script src="../js/testimonials.js"></script>
+</body>
+</html>

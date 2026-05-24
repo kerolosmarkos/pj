@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties | Aurum Estates</title>
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/properties.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="properties">
+    <div class="loader" id="loader"><div class="loader-brand">AURUM</div><div class="loader-line"></div><p data-i18n="loaderText">Luxury Estates</p></div>
+
+    <header class="navbar" id="navbar">
+        <a href="../index.html" class="brand"><span class="brand-mark">A</span><span><strong>AURUM</strong><small>ESTATES</small></span></a>
+        <nav class="nav-menu" id="navMenu">
+            <a href="../index.html" data-i18n="navHome">Home</a>
+            <a href="properties.html" class="active" data-i18n="navProperties">Properties</a>
+            <a href="about.html" data-i18n="navAbout">About Us</a>
+            <a href="services.html" data-i18n="navServices">Services</a>
+            <a href="projects.html" data-i18n="navProjects">Projects</a>
+            <a href="testimonials.html" data-i18n="navTestimonials">Testimonials</a>
+            <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="nav-actions"><button class="icon-btn" id="themeToggle">🌙</button><button class="lang-btn" id="languageToggle">AR</button><button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button></div>
+    </header>
+
+    <main>
+        <section class="page-hero properties-hero">
+            <div class="hero-shade"></div>
+            <div class="page-hero-content reveal">
+                <span class="eyebrow" data-i18n="propertiesEyebrow">Exclusive Listings</span>
+                <h1 data-i18n="propertiesTitle">Luxury Properties</h1>
+                <p data-i18n="propertiesSubtitle">Browse villas, mansions, apartments and penthouses in prestigious locations.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <form class="filters glass reveal" id="propertyFilters">
+                <input type="search" id="propertySearch" data-i18n-placeholder="searchPlaceholder" placeholder="Search location or property">
+
+                <select id="filterType">
+                    <option value="all" data-i18n="allTypes">All Types</option>
+                    <option value="Villa" data-i18n="villa">Villa</option>
+                    <option value="Penthouse" data-i18n="penthouse">Penthouse</option>
+                    <option value="Mansion" data-i18n="mansion">Mansion</option>
+                    <option value="Apartment" data-i18n="apartment">Apartment</option>
+                </select>
+
+                <select id="filterBedrooms">
+                    <option value="all" data-i18n="bedrooms">Bedrooms</option>
+                    <option value="2">2+</option>
+                    <option value="3">3+</option>
+                    <option value="4">4+</option>
+                    <option value="5">5+</option>
+                </select>
+
+                <select id="filterPrice">
+                    <option value="999999999" data-i18n="anyPrice">Any Price</option>
+                    <option value="3000000">$3M</option>
+                    <option value="7000000">$7M</option>
+                    <option value="12000000">$12M</option>
+                    <option value="20000000">$20M</option>
+                </select>
+
+                <button class="btn btn-dark" type="submit" data-i18n="search">Search</button>
+            </form>
+
+            <div class="category-tabs reveal">
+                <button class="category-btn active" data-category="all" data-i18n="all">All</button>
+                <button class="category-btn" data-category="Villa" data-i18n="villa">Villa</button>
+                <button class="category-btn" data-category="Penthouse" data-i18n="penthouse">Penthouse</button>
+                <button class="category-btn" data-category="Mansion" data-i18n="mansion">Mansion</button>
+                <button class="category-btn" data-category="Apartment" data-i18n="apartment">Apartment</button>
+            </div>
+
+            <div class="properties-grid" id="propertiesGrid"></div>
+            <div class="pagination" id="pagination"></div>
+        </section>
+    </main>
+
+    <div class="modal" id="propertyModal">
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose">×</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+                        <div>
+                <h3>AURUM ESTATES</h3>
+                <p data-i18n="footerText">Luxury real estate advisory for premium residences, investments and private property portfolios.</p>
+                <div class="socials"><a href="#">Fb</a><a href="#">In</a><a href="#">Ig</a><a href="#">X</a></div>
+            </div>
+
+            <div>
+                <h4 data-i18n="quickLinks">Quick Links</h4>
+                <a href="properties.html" data-i18n="navProperties">Properties</a>
+                <a href="about.html" data-i18n="navAbout">About Us</a>
+                <a href="services.html" data-i18n="navServices">Services</a>
+                <a href="contact.html" data-i18n="navContact">Contact</a>
+            </div>
+
+            <div>
+                <h4 data-i18n="services">Services</h4>
+                <a href="services.html" data-i18n="buyProperty">Buy Property</a>
+                <a href="services.html" data-i18n="sellProperty">Sell Property</a>
+                <a href="services.html" data-i18n="investments">Investments</a>
+                <a href="services.html" data-i18n="consulting">Consulting</a>
+            </div>
+
+            <div>
+                <h4 data-i18n="contactInfo">Contact Info</h4>
+                <p>+1 800 555 0199</p>
+                <p>hello@aurumestates.com</p>
+                <p data-i18n="address">900 Luxury Avenue, Beverly Hills</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p data-i18n="copyright">© 2026 Aurum Estates. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/animation.js"></script>
+    <script src="../js/properties.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+.about-hero {
+    background-image: url("https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1800&q=85");
+}
+
+.split-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.split-text p {
+    margin-bottom: 16px;
+}
+
+.split-image img {
+    height: 520px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-premium);
+}
+
+.mission-grid {
+    background: var(--bg-soft);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+.team-card {
+    background: var(--card-solid);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+}
+
+.team-card:hover {
+    transform: translateY(-9px);
+}
+
+.team-card img {
+    height: 360px;
+    object-fit: cover;
+}
+
+.team-card h3 {
+    margin-top: 22px;
+}
+
+.team-card p {
+    color: var(--gold);
+    font-weight: 800;
+    margin: 6px 0 25px;
+}
+
+.timeline-section {
+    background: var(--bg-soft);
+}
+
+.timeline {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 26px;
+    width: 2px;
+    background: var(--gold);
+}
+
+.timeline-item {
+    position: relative;
+    padding: 0 0 38px 78px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: 15px;
+    top: 6px;
+    width: 22px;
+    height: 22px;
+    background: var(--gold);
+    border: 5px solid var(--bg);
+    border-radius: 50%;
+}
+
+.timeline-item strong {
+    color: var(--gold);
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+}
+
+[dir="rtl"] .timeline::before {
+    left: auto;
+    right: 26px;
+}
+
+[dir="rtl"] .timeline-item {
+    padding: 0 78px 38px 0;
+}
+
+[dir="rtl"] .timeline-item::before {
+    left: auto;
+    right: 15px;
+}

@@ -1,0 +1,45 @@
+:root {
+    --font-heading: "Playfair Display", Georgia, serif;
+    --font-body: "Inter", Arial, sans-serif;
+
+    --gold: #d4af37;
+    --gold-2: #b89020;
+    --navy: #071426;
+    --navy-2: #0d2138;
+    --white: #ffffff;
+    --gray: #f4f6f8;
+    --gray-2: #dce2ea;
+    --text-dark: #1d2a3d;
+    --text-muted: #6d7786;
+
+    --radius-sm: 12px;
+    --radius-md: 18px;
+    --radius-lg: 28px;
+
+    --shadow-soft: 0 18px 45px rgba(7, 20, 38, 0.12);
+    --shadow-premium: 0 28px 80px rgba(7, 20, 38, 0.25);
+
+    --transition: 0.35s ease;
+}
+
+html[data-theme="dark"] {
+    --bg: #071426;
+    --bg-soft: #0d2138;
+    --card: rgba(255, 255, 255, 0.07);
+    --card-solid: #0f263f;
+    --text: #ffffff;
+    --muted: rgba(255, 255, 255, 0.68);
+    --border: rgba(255, 255, 255, 0.12);
+    --navbar-bg: rgba(7, 20, 38, 0.88);
+}
+
+html[data-theme="light"] {
+    --bg: #ffffff;
+    --bg-soft: #f4f6f8;
+    --card: rgba(255, 255, 255, 0.82);
+    --card-solid: #ffffff;
+    --text: #1d2a3d;
+    --muted: #6d7786;
+    --border: rgba(7, 20, 38, 0.1);
+    --navbar-bg: rgba(7, 20, 38, 0.86);
+}

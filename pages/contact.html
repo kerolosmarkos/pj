@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Aurum Estates</title>
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-page="contact">
+    <div class="loader" id="loader"><div class="loader-brand">AURUM</div><div class="loader-line"></div><p data-i18n="loaderText">Luxury Estates</p></div>
+
+    <header class="navbar" id="navbar">
+        <a href="../index.html" class="brand"><span class="brand-mark">A</span><span><strong>AURUM</strong><small>ESTATES</small></span></a>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="../index.html" data-i18n="navHome">Home</a>
+            <a href="properties.html" data-i18n="navProperties">Properties</a>
+            <a href="about.html" data-i18n="navAbout">About Us</a>
+            <a href="services.html" data-i18n="navServices">Services</a>
+            <a href="projects.html" data-i18n="navProjects">Projects</a>
+            <a href="testimonials.html" data-i18n="navTestimonials">Testimonials</a>
+            <a href="contact.html" class="active" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="icon-btn" id="themeToggle">🌙</button>
+            <button class="lang-btn" id="languageToggle">AR</button>
+            <button class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero contact-hero">
+            <div class="hero-shade"></div>
+            <div class="page-hero-content reveal">
+                <span class="eyebrow" data-i18n="contactEyebrow">Private Consultation</span>
+                <h1 data-i18n="contactTitle">Contact Aurum Estates</h1>
+                <p data-i18n="contactSubtitle">Speak with our luxury property advisors today.</p>
+            </div>
+        </section>
+
+        <section class="section contact-section">
+            <div class="contact-layout">
+                <form class="contact-form glass reveal" id="contactForm" novalidate>
+                    <span class="eyebrow" data-i18n="sendMessage">Send Message</span>
+                    <h2 data-i18n="contactFormTitle">Start Your Real Estate Journey</h2>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name" data-i18n="fullName">Full Name</label>
+                            <input id="name" type="text" data-i18n-placeholder="namePlaceholder" placeholder="Your full name">
+                            <small></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" data-i18n="email">Email</label>
+                            <input id="email" type="email" data-i18n-placeholder="emailPlaceholder" placeholder="you@example.com">
+                            <small></small>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone" data-i18n="phone">Phone</label>
+                            <input id="phone" type="tel" data-i18n-placeholder="phonePlaceholder" placeholder="+1 800 555 0199">
+                            <small></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest" data-i18n="interest">Interest</label>
+                            <select id="interest">
+                                <option value="" data-i18n="selectService">Select Service</option>
+                                <option value="buy" data-i18n="buyProperty">Buy Property</option>
+                                <option value="sell" data-i18n="sellProperty">Sell Property</option>
+                                <option value="investment" data-i18n="investments">Investments</option>
+                                <option value="consulting" data-i18n="consulting">Consulting</option>
+                            </select>
+                            <small></small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" data-i18n="message">Message</label>
+                        <textarea id="message" rows="6" data-i18n-placeholder="messagePlaceholder" placeholder="Tell us about your goals"></textarea>
+                        <small></small>
+                    </div>
+
+                    <button class="btn btn-gold" type="submit" data-i18n="submitRequest">Submit Request</button>
+                    <p class="form-status" id="formStatus"></p>
+                </form>
+
+                <aside class="contact-info reveal">
+                    <div class="info-card"><h3 data-i18n="phone">Phone</h3><p>+1 800 555 0199</p></div>
+                    <div class="info-card"><h3 data-i18n="email">Email</h3><p>hello@aurumestates.com</p></div>
+                    <div class="info-card"><h3 data-i18n="addressLabel">Address</h3><p data-i18n="address">900 Luxury Avenue, Beverly Hills</p></div>
+                    <div class="info-card"><h3 data-i18n="socialLinks">Social Links</h3><div class="socials"><a href="#">Fb</a><a href="#">In</a><a href="#">Ig</a><a href="#">X</a></div></div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="map-section reveal">
+            <iframe title="Google Map" src="https://www.google.com/maps?q=Beverly%20Hills%20California&output=embed" loading="lazy"></iframe>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div><h3>AURUM ESTATES</h3><p data-i18n="footerText">Luxury real estate advisory for premium residences, investments and private property portfolios.</p><div class="socials"><a href="#">Fb</a><a href="#">In</a><a<a href="#">Ig</a><a href="#">X</a></div></div>
+            <div><h4 data-i18n="quickLinks">Quick Links</h4><a href="properties.html" data-i18n="navProperties">Properties</a><a href="about.html" data-i18n="navAbout">About Us</a><a href="services.html" data-i18n="navServices">Services</a><a href="contact.html" data-i18n="navContact">Contact</a></div>
+            <div><h4 data-i18n="services">Services</h4><a href="services.html" data-i18n="buyProperty">Buy Property</a><a href="services.html" data-i18n="sellProperty">Sell Property</a><a href="services.html" data-i18n="investments">Investments</a><a href="services.html" data-i18n="consulting">Consulting</a></div>
+            <div><h4 data-i18n="contactInfo">Contact Info</h4><p>+1 800 555 0199</p><p>hello@aurumestates.com</p><p data-i18n="address">900 Luxury Avenue, Beverly Hills</p></div>
+        </div>
+        <div class="footer-bottom"><p data-i18n="copyright">© 2026 Aurum Estates. All Rights Reserved.</p></div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/language.js"></script>
+    <script src="../js/navbar.js"></script>
+    <script src="../js/animation.js"></script>
+    <script src="../js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+.testimonials-hero {
+    background-image: url("https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=1800&q=85");
+}
+
+.testimonial-slider {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 24px;
+    align-items: center;
+}
+
+.slider-btn {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+.testimonial-card {
+    min-height: 360px;
+    border-radius: var(--radius-md);
+    padding: 48px;
+    text-align: center;
+}
+
+.testimonial-card img {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 18px;
+    border: 4px solid var(--gold);
+}
+
+.testimonial-card .stars,
+.review-card .stars {
+    color: var(--gold);
+    font-size: 1.15rem;
+    margin-bottom: 16px;
+}
+
+.testimonial-card p {
+    max-width: 720px;
+    margin: 0 auto 22px;
+    font-size: 1.08rem;
+    font-style: italic;
+}
+
+.testimonial-card span {
+    color: var(--gold);
+    font-weight: 800;
+}
+
+.testimonial-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.testimonial-dots button {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--border);
+}
+
+.testimonial-dots button.active {
+    background: var(--gold);
+}
+
+.review-section {
+    background: var(--bg-soft);
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.review-card {
+    background: var(--card-solid);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 34px;
+    box-shadow: var(--shadow-soft);
+}
